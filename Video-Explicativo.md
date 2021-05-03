@@ -1,1 +1,1 @@
-![Video Explicativo](URLURLURL)
+![Video Explicativo](https://github.com/IgnacioPinedo/Projeto-DS-II/blob/main/Video%20Explicativo.mp4)
